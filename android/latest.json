@@ -1,12 +1,13 @@
 {
-  "versionCode": 44,
-  "versionName": "0.16.3",
-  "apk": "Onda-0.16.3.apk",
-  "size": 15436941,
-  "sha256": "c5325485408919f497c7639573c917a0174f25c00858af723088efc3d69b9262",
+  "versionCode": 45,
+  "versionName": "0.17.0",
+  "apk": "Onda-0.17.0.apk",
+  "size": 15455653,
+  "sha256": "c8fa1c7d351f938ff690e4e60cfdad47ba32b5895e22b529dc275d37d3824f83",
   "date": "2026-12-26",
   "notes": [
-    "Il cuore nel player delle notifiche, nella schermata di blocco e in auto",
-    "Scegli il tasto accanto al cuore e la copertina poggia sulle onde del tuo tema"
+    "Metti a riposo un brano per 1, 7 o 30 giorni e casuale che tiene lontani i brani dello stesso artista",
+    "Suona una volta: poi riprende il brano di prima, dallo stesso secondo",
+    "Riprendi le code lasciate a metà e annulla se togli un brano da una playlist"
   ]
 }
