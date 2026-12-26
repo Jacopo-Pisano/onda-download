@@ -1,11 +1,12 @@
 {
-  "versionCode": 38,
-  "versionName": "0.14.1",
-  "apk": "Onda-0.14.1.apk",
-  "size": 15363357,
-  "sha256": "0df3014c884ddc37e131b38d7fd2d9abc24d03f395863b0be23f545794e916d9",
+  "versionCode": 39,
+  "versionName": "0.14.2",
+  "apk": "Onda-0.14.2.apk",
+  "size": 15367313,
+  "sha256": "d84fa926692989fa73d12a16065f5322ac11d531d0b577af1564819fdeec5518",
   "date": "2026-12-26",
   "notes": [
-    "Una notifica ti avvisa quando esce una nuova versione, anche con Onda chiusa"
+    "Generi nelle playlist: scegli un genere e vedi solo quei brani, anche come sotto-playlist",
+    "Video: la copertina non resta più sotto il video"
   ]
 }
