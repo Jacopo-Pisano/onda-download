@@ -1,13 +1,11 @@
 {
-  "versionCode": 47,
-  "versionName": "0.18.1",
-  "apk": "Onda-0.18.1.apk",
-  "size": 15485225,
-  "sha256": "f86dd2e38420dc049bcaea7c2de1247f481cd7bd7d9a1345ff88fd1f9758aa2d",
+  "versionCode": 48,
+  "versionName": "0.18.2",
+  "apk": "Onda-0.18.2.apk",
+  "size": 15486725,
+  "sha256": "7663f1a8016b50cc7997a0407437ddb282f31b273ee60316be227ed34b17529f",
   "date": "2026-12-26",
   "notes": [
-    "Home più ordinata: DJ, Insieme, Riconosci e Riepilogo galleggiano sul mare in alto, sotto c'è solo la tua musica",
-    "La musica per adesso sta in una riga: toccala e parte",
-    "Trascina la Home verso il basso per aggiornarla"
+    "Tornare indietro è più fluido: la pagina di prima scorre accanto al dito, senza scatti"
   ]
 }
