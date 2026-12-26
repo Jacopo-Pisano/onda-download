@@ -1,13 +1,10 @@
 {
-  "versionCode": 32,
-  "versionName": "0.13.4",
-  "apk": "Onda-0.13.4.apk",
-  "size": 15261785,
-  "sha256": "99b566f627ca5fed1510e0ac53b79639799f83d1b33028fd4c465dac6395de19",
+  "versionCode": 33,
+  "versionName": "0.13.5",
+  "apk": "Onda-0.13.5.apk",
+  "size": 15262393,
+  "sha256": "72060b9e62c93e26d84630575051083f45f2f55963529ae0724f20dc1e598ec3",
   "notes": [
-    "Copertina non più bloccata di lato e altri bug corretti",
-    "Nuove gesture su telefono e tablet",
-    "Il pulsante del DJ ti chiede cosa ascoltare",
-    "Aggiornamenti direttamente dall'app"
+    "I brani che ti piacciono su Spotify non risultano più vuoti"
   ]
 }
