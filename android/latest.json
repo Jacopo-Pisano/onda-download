@@ -1,11 +1,12 @@
 {
-  "versionCode": 35,
-  "versionName": "0.13.7",
-  "apk": "Onda-0.13.7.apk",
-  "size": 15280949,
-  "sha256": "cf5e597174ddcb3df311c9c0a9c0f8dad046a42e2d7296bdde34e933d717dafc",
+  "versionCode": 36,
+  "versionName": "0.13.8",
+  "apk": "Onda-0.13.8.apk",
+  "size": 15302833,
+  "sha256": "a04fa05f6141157fc911ea765642b21829a8b63defb07c6056432ebd27236dd7",
   "notes": [
-    "Riepilogo sempre aggiornato: giorni, serie in corso e brano in ascolto",
-    "Gli ascolti non si perdono più e contano nel giorno giusto"
+    "Grafica nuova: colori più morbidi, titoli grandi, schede raggruppate e forme a petali",
+    "Lettore ridisegnato, con un tasto grande e i comandi vicino al pollice",
+    "Riconoscimento dei brani, DJ e riepilogo rinnovati"
   ]
 }
