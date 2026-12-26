@@ -1,12 +1,13 @@
 {
-  "versionCode": 46,
-  "versionName": "0.18.0",
-  "apk": "Onda-0.18.0.apk",
-  "size": 15484401,
-  "sha256": "6056a39bc62281750876f0f8753c4bf0d718f78af5e485b3a7fa5c0d452c2f4c",
+  "versionCode": 47,
+  "versionName": "0.18.1",
+  "apk": "Onda-0.18.1.apk",
+  "size": 15485225,
+  "sha256": "f86dd2e38420dc049bcaea7c2de1247f481cd7bd7d9a1345ff88fd1f9758aa2d",
   "date": "2026-12-26",
   "notes": [
-    "Ascolta insieme: crei una stanza, mandi il link e sentite lo stesso brano nello stesso momento",
-    "Chi crea la stanza sceglie la musica, gli altri aggiungono brani alla coda"
+    "Home più ordinata: DJ, Insieme, Riconosci e Riepilogo galleggiano sul mare in alto, sotto c'è solo la tua musica",
+    "La musica per adesso sta in una riga: toccala e parte",
+    "Trascina la Home verso il basso per aggiornarla"
   ]
 }
