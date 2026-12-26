@@ -1,12 +1,15 @@
 {
-  "versionCode": 36,
-  "versionName": "0.13.8",
-  "apk": "Onda-0.13.8.apk",
-  "size": 15302833,
-  "sha256": "a04fa05f6141157fc911ea765642b21829a8b63defb07c6056432ebd27236dd7",
+  "versionCode": 37,
+  "versionName": "0.14.0",
+  "apk": "Onda-0.14.0.apk",
+  "size": 15359341,
+  "sha256": "c8f134f1af0f310f2c16bd46e1e221fc6a1f9c6cfe129c360e19e00e278b84e7",
+  "date": "2026-12-26",
   "notes": [
-    "Grafica nuova: colori più morbidi, titoli grandi, schede raggruppate e forme a petali",
-    "Lettore ridisegnato, con un tasto grande e i comandi vicino al pollice",
-    "Riconoscimento dei brani, DJ e riepilogo rinnovati"
+    "Il video del brano nel lettore, anche a schermo intero",
+    "Equalizzatore, velocità, tonalità e salto dei silenzi",
+    "Nuovo menu del brano: radio, dettagli, blocco di un artista",
+    "Cronologia di ascolto con ricerca",
+    "Scelta di cuffie e casse dal lettore"
   ]
 }
