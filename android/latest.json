@@ -1,10 +1,11 @@
 {
-  "versionCode": 33,
-  "versionName": "0.13.5",
-  "apk": "Onda-0.13.5.apk",
-  "size": 15262393,
-  "sha256": "72060b9e62c93e26d84630575051083f45f2f55963529ae0724f20dc1e598ec3",
+  "versionCode": 34,
+  "versionName": "0.13.6",
+  "apk": "Onda-0.13.6.apk",
+  "size": 15263685,
+  "sha256": "472c8ef07c4ffb47f31a023043a02482fc3adf8da9cb258194dc21dc372c904c",
   "notes": [
-    "I brani che ti piacciono su Spotify non risultano più vuoti"
+    "Home mescolata: Spotify e YouTube Music si alternano fin dall'inizio",
+    "Quando apri Onda, ti propone l'ultima versione"
   ]
 }
