@@ -1,15 +1,12 @@
 {
-  "versionCode": 41,
-  "versionName": "0.16.0",
-  "apk": "Onda-0.16.0.apk",
-  "size": 15430905,
-  "sha256": "4941771520cb061280299e3bc60d6b0188da86e154c7381d5f4403ba89ea6ec9",
+  "versionCode": 42,
+  "versionName": "0.16.1",
+  "apk": "Onda-0.16.1.apk",
+  "size": 15432805,
+  "sha256": "c798b688cb14962a0106b82010739ca13c344673b199501f778e3cdf15111bc8",
   "date": "2026-12-26",
   "notes": [
-    "Il mare si muove con te: onde, icone e copertine seguono l'inclinazione del telefono",
-    "Quattro temi con anteprima, dal pulsante con la tavolozza",
-    "Il Riepilogo è un viaggio in nave, con il mix dei tuoi brani più ascoltati",
-    "Pubblichi il Riepilogo nelle storie, come immagini",
-    "Torni indietro e cambi sezione con uno swipe"
+    "L'acqua si muove come l'acqua: quando inclini il telefono ogni onda arriva con calma, con il suo peso e i suoi tempi",
+    "Icone e copertine galleggiano ognuna a modo suo"
   ]
 }
