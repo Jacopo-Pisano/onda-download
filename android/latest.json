@@ -1,0 +1,13 @@
+{
+  "versionCode": 32,
+  "versionName": "0.13.4",
+  "apk": "Onda-0.13.4.apk",
+  "size": 15261785,
+  "sha256": "99b566f627ca5fed1510e0ac53b79639799f83d1b33028fd4c465dac6395de19",
+  "notes": [
+    "Copertina non più bloccata di lato e altri bug corretti",
+    "Nuove gesture su telefono e tablet",
+    "Il pulsante del DJ ti chiede cosa ascoltare",
+    "Aggiornamenti direttamente dall'app"
+  ]
+}
