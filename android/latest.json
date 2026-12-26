@@ -1,15 +1,11 @@
 {
-  "versionCode": 37,
-  "versionName": "0.14.0",
-  "apk": "Onda-0.14.0.apk",
-  "size": 15359341,
-  "sha256": "c8f134f1af0f310f2c16bd46e1e221fc6a1f9c6cfe129c360e19e00e278b84e7",
+  "versionCode": 38,
+  "versionName": "0.14.1",
+  "apk": "Onda-0.14.1.apk",
+  "size": 15363357,
+  "sha256": "0df3014c884ddc37e131b38d7fd2d9abc24d03f395863b0be23f545794e916d9",
   "date": "2026-12-26",
   "notes": [
-    "Il video del brano nel lettore, anche a schermo intero",
-    "Equalizzatore, velocità, tonalità e salto dei silenzi",
-    "Nuovo menu del brano: radio, dettagli, blocco di un artista",
-    "Cronologia di ascolto con ricerca",
-    "Scelta di cuffie e casse dal lettore"
+    "Una notifica ti avvisa quando esce una nuova versione, anche con Onda chiusa"
   ]
 }
