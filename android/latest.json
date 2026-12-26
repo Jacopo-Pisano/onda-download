@@ -1,12 +1,14 @@
 {
-  "versionCode": 39,
-  "versionName": "0.14.2",
-  "apk": "Onda-0.14.2.apk",
-  "size": 15367313,
-  "sha256": "d84fa926692989fa73d12a16065f5322ac11d531d0b577af1564819fdeec5518",
+  "versionCode": 40,
+  "versionName": "0.15.0",
+  "apk": "Onda-0.15.0.apk",
+  "size": 15376577,
+  "sha256": "1fc7043ba53b4fbecad65d613fbc1a284026b7d2205c9eb89ddd75b6b0d7086d",
   "date": "2026-12-26",
   "notes": [
-    "Generi nelle playlist: scegli un genere e vedi solo quei brani, anche come sotto-playlist",
-    "Video: la copertina non resta più sotto il video"
+    "Uno stile tutto di Onda: il mare in ogni schermata, con onde che si muovono con la musica",
+    "Barra del brano a onda, con una boa da trascinare",
+    "La Home mostra il cielo dell'ora in cui la apri",
+    "Onda impara da tutto quello che ascolti, non solo dal DJ"
   ]
 }
