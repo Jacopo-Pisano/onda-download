@@ -1,15 +1,13 @@
 {
-  "versionCode": 51,
-  "versionName": "0.20.0",
-  "apk": "Onda-0.20.0.apk",
-  "size": 15576389,
-  "sha256": "12d5474d29f3da23f92a84866282808b1fa4ece55e960fac9b6f61c782403e5d",
+  "versionCode": 52,
+  "versionName": "0.20.1",
+  "apk": "Onda-0.20.1.apk",
+  "size": 15579133,
+  "sha256": "32a0786aa9425d939f221cdbef65b941b159d84a7e523b75c157c3eb831a43b8",
   "date": "2026-12-27",
   "notes": [
-    "Un brano sfuma nell’altro, anche con il DJ: i secondi si scelgono in Impostazioni, Suono",
-    "Il testo segna ogni parola: si riempie d’acqua mentre viene cantata",
-    "Bolle a ritmo nel player, si spengono da Temi",
-    "Playlist che si riempiono da sole: scegli le regole o descrivile con una frase",
-    "Il saluto della Home non finisce più sopra la luna"
+    "In auto basta la voce: apri Onda DJ e parla, ti ascolta anche dopo ogni risposta",
+    "Riprendi una sessione in Android Auto, in Recenti",
+    "Il DJ capisce “più vecchio” e “più recente”"
   ]
 }
