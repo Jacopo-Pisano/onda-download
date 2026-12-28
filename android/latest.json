@@ -1,12 +1,12 @@
 {
-  "versionCode": 53,
-  "versionName": "0.20.2",
-  "apk": "Onda-0.20.2.apk",
-  "size": 15586337,
-  "sha256": "52d27d4d109541c22651280dabe05ef44c166ecdd4a4cc3a55aa39e790100d7e",
+  "versionCode": 54,
+  "versionName": "0.20.3",
+  "apk": "Onda-0.20.3.apk",
+  "size": 15586297,
+  "sha256": "38cf1eb3c46a24acb9c9394d04fdd5334d78cbe9b2d7a264502b71c628f9d83c",
   "date": "2026-12-28",
   "notes": [
-    "Il DJ mette la canzone che chiedi: di’ “metti Come mai degli 883” e parte proprio quella",
-    "Prima la voce, poi la musica: la canzone aspetta che il DJ abbia finito di parlare"
+    "Niente più silenzio al cambio di brano: il mix continua, basso, sotto la voce del DJ",
+    "Quando il DJ ha finito, il volume risale piano"
   ]
 }
