@@ -1,13 +1,12 @@
 {
-  "versionCode": 52,
-  "versionName": "0.20.1",
-  "apk": "Onda-0.20.1.apk",
-  "size": 15579133,
-  "sha256": "32a0786aa9425d939f221cdbef65b941b159d84a7e523b75c157c3eb831a43b8",
-  "date": "2026-12-27",
+  "versionCode": 53,
+  "versionName": "0.20.2",
+  "apk": "Onda-0.20.2.apk",
+  "size": 15586337,
+  "sha256": "52d27d4d109541c22651280dabe05ef44c166ecdd4a4cc3a55aa39e790100d7e",
+  "date": "2026-12-28",
   "notes": [
-    "In auto basta la voce: apri Onda DJ e parla, ti ascolta anche dopo ogni risposta",
-    "Riprendi una sessione in Android Auto, in Recenti",
-    "Il DJ capisce “più vecchio” e “più recente”"
+    "Il DJ mette la canzone che chiedi: di’ “metti Come mai degli 883” e parte proprio quella",
+    "Prima la voce, poi la musica: la canzone aspetta che il DJ abbia finito di parlare"
   ]
 }
