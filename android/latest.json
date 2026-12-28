@@ -1,12 +1,15 @@
 {
-  "versionCode": 54,
-  "versionName": "0.20.3",
-  "apk": "Onda-0.20.3.apk",
-  "size": 15586297,
-  "sha256": "38cf1eb3c46a24acb9c9394d04fdd5334d78cbe9b2d7a264502b71c628f9d83c",
+  "versionCode": 55,
+  "versionName": "0.21.0",
+  "apk": "Onda-0.21.0.apk",
+  "size": 15629001,
+  "sha256": "fbca14fb28d2763e3ecf1510889be51eaf97042496085edf2708a735bdb49b84",
   "date": "2026-12-28",
   "notes": [
-    "Niente più silenzio al cambio di brano: il mix continua, basso, sotto la voce del DJ",
-    "Quando il DJ ha finito, il volume risale piano"
+    "Playlist di YouTube Music in Libreria, insieme a quelle di Spotify",
+    "Smart shuffle: aggiunge brani nuovi che non hai già nella lista",
+    "Parte la canzone giusta: Onda controlla titolo e artista",
+    "L’analisi delle playlist ha i grafici e la ricerca degli anni non si blocca più",
+    "Due temi senza onde, Chiaro e Scuro, e testi riscritti"
   ]
 }
