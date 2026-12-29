@@ -1,12 +1,14 @@
 {
-  "versionCode": 61,
-  "versionName": "0.22.2",
-  "apk": "Onda-0.22.2.apk",
-  "size": 15647393,
-  "sha256": "2f451a70e47a1844741871eca00fa912db3d8952af67c47840700dbd75dabdc1",
+  "versionCode": 66,
+  "versionName": "0.22.5",
+  "apk": "Onda-0.22.5.apk",
+  "size": 15651481,
+  "sha256": "afba622e848cd13932285dba6b1d43805ad577ff82056664c97793a3171fcb3b",
   "date": "2026-12-29",
   "notes": [
-    "Niente cover al posto dell’originale",
-    "I tasti avanti e indietro dell’auto cambiano canzone anche a fine coda e dopo un problema di rete"
+    "La copertina torna al centro dopo lo swipe",
+    "Puoi spegnere la dissolvenza in Impostazioni, Suono",
+    "Il volume non crolla più dopo un silenzio e “Salta i silenzi” non tocca più le pause in mezzo al brano",
+    "Onda consuma meno batteria"
   ]
 }
