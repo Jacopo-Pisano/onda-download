@@ -1,11 +1,12 @@
 {
-  "versionCode": 59,
-  "versionName": "0.22.1",
-  "apk": "Onda-0.22.1.apk",
-  "size": 15642689,
-  "sha256": "093a591bbc8c34bb1c249500ed1a1f257f7ab8400bda74540ac7f61f55680ded",
+  "versionCode": 61,
+  "versionName": "0.22.2",
+  "apk": "Onda-0.22.2.apk",
+  "size": 15647393,
+  "sha256": "2f451a70e47a1844741871eca00fa912db3d8952af67c47840700dbd75dabdc1",
   "date": "2026-12-29",
   "notes": [
-    "Se giri il telefono, l’app resta in verticale"
+    "Niente cover al posto dell’originale",
+    "I tasti avanti e indietro dell’auto cambiano canzone anche a fine coda e dopo un problema di rete"
   ]
 }
