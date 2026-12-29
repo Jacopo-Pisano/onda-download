@@ -1,14 +1,11 @@
 {
-  "versionCode": 58,
-  "versionName": "0.22.0",
-  "apk": "Onda-0.22.0.apk",
-  "size": 15642337,
-  "sha256": "581b51d5be6dc03133d5e7553c5ef3c7a024867b66589c8e920a969e5a285d34",
-  "date": "2026-12-28",
+  "versionCode": 59,
+  "versionName": "0.22.1",
+  "apk": "Onda-0.22.1.apk",
+  "size": 15642689,
+  "sha256": "093a591bbc8c34bb1c249500ed1a1f257f7ab8400bda74540ac7f61f55680ded",
+  "date": "2026-12-29",
   "notes": [
-    "Aggiungi un brano alle tue playlist di YouTube Music e Spotify",
-    "Filtra una playlist per anno preciso, per esempio il 2018",
-    "Con il casuale acceso la coda mostra l’ordine in cui ascolterai i brani",
-    "Puoi fermare le icone che si muovono, in Impostazioni"
+    "Se giri il telefono, l’app resta in verticale"
   ]
 }
