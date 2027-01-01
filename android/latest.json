@@ -1,14 +1,13 @@
 {
-  "versionCode": 66,
-  "versionName": "0.22.5",
-  "apk": "Onda-0.22.5.apk",
-  "size": 15651481,
-  "sha256": "afba622e848cd13932285dba6b1d43805ad577ff82056664c97793a3171fcb3b",
-  "date": "2026-12-29",
+  "versionCode": 72,
+  "versionName": "0.25.1",
+  "apk": "Onda-0.25.1.apk",
+  "size": 15687193,
+  "sha256": "c135ab3904156fd9caeb0ee413ee6aa5045db5e1c846eae58b6919c5a2f28782",
+  "date": "2027-01-01",
   "notes": [
-    "La copertina torna al centro dopo lo swipe",
-    "Puoi spegnere la dissolvenza in Impostazioni, Suono",
-    "Il volume non crolla più dopo un silenzio e “Salta i silenzi” non tocca più le pause in mezzo al brano",
-    "Onda consuma meno batteria"
+    "Home ridisegnata, con icone nuove che si muovono",
+    "Il lettore in basso si riempie d’acqua con la canzone e il bordo si increspa quando lo tocchi",
+    "Pulsanti, ricerca, DJ, riepilogo e statistiche hanno un nuovo stile che ricorda l’acqua"
   ]
 }
